@@ -35,61 +35,73 @@ Safeguarding and Adherence: Guarantees that sensitive data (payment, personal in
 1.5 **Risk Definitions**:
 
 **System Downtime Risk** 
+
 Definition: The possibility that server malfunctions, system overloads, or infrastructure problems will cause the software system to go down or experience outages. Users may be unable to purchase tickets during downtime, which could result in missed sales and unhappy customers.
 Effects include decreased sales, harm to one's reputation, unsatisfied customers, and ineffective operations.
 Mitigation: To swiftly identify and fix problems, use load balancing, redundant servers, and real-time monitoring solutions.
 
-**Cybersecurity and Data Breach** 
+**Cybersecurity and Data Breach**
+ 
 Risk definition is the possibility that private passenger data (such as payment details and personal information) will be compromised by hackers, illegal access, or data breaches. Weak security measures or system vulnerabilities may be to blame for this.
 Impact: Penalties for breaking data privacy laws (such as the GDPR), financial loss, legal ramifications, loss of customer trust, etc.
 Mitigation: Follow cybersecurity best practices, employ encryption, secure authentication, and conduct frequent security assessments.
 
 **Payment Processing Failure** 
+
 Definition: The possibility that network outages, problems with the payment gateway, or mistakes in transaction processing will cause a payment transaction to fail. This can result in unfinished reservations and irate customers.
 Impact: A decrease in revenue, complaints from customers, and more support expenses.
 Mitigation strategies include integrating several payment gateways for redundancy, making sure that error handling is reliable, and informing users clearly when a payment fails.
 
 **System Scalability** 
+
 Risk: The possibility that the system won't scale well during times of high demand (holiday seasons, special events, etc.), which could result in sluggish performance or crashes.
 Impact: Poor customer experience, unsuccessful transactions, decreased system performance, and revenue loss during peak periods.
 Mitigation strategies include designing the system with scalable cloud infrastructure, doing routine load testing, and improving the speed of the database and applications.
 
 **Inaccurate Train Schedule and Availability Data** 
+
 Risk: The possibility that the train schedule or seat availability data is out of date because of inadequate data synchronization, sluggish system updates, or miscommunication between the railway operators and the ticketing system.
 Impact: Inaccurate traveler information, excessive or insufficient reservations, disgruntled customers, and a rise in customer service queries.
 Mitigation: Make sure that the railway systems are synchronized in real-time, and include systems for prompt updates and data validation on availability and schedules.
 
 **Regulatory Risk and Compliance** 
+
 Definition: The danger of breaking any laws or rules pertaining to consumer rights, data security, or transportation laws. This can involve not adhering to regulations on ticket reimbursements, data privacy (like GDPR), or passenger accessibility for those with disabilities.
 Impact: Penalties, lawsuits, harm to one's reputation, and a decline in stakeholder trust.
 Mitigation strategies include keeping abreast of pertinent laws and regulations, putting compliance monitoring systems in place, and routinely reviewing and updating policies to reflect changes in the law.
 
 **Usability and User Experience Risk** 
+
 Definition: The possibility that users would find the system slow, unintuitive, or prone to mistakes, which could result in canceled reservations and unfavorable reviews. Technical issues, sluggish loading times, and complex interfaces can all contribute to a poor user experience.
 Impact: Lowered consumer satisfaction, increased bounce rates, fewer return business, and unfavorable customer feedback.
 Mitigation strategies include extensive user testing, ongoing interface improvement based on user feedback, and responsive design for desktop, mobile, and kiosk platforms.
 
 **Definition of Integration Failure Risk** 
+
 Definition: The possibility that the system may not correctly interface with external systems, such as payment gateways, national railway databases, or third-party travel platforms, leading to inaccurate ticketing, incomplete data, or interrupted service.
 Impact: Inaccurate information, operational inefficiencies, transaction failures, and postponed reservations.
 Mitigation: Test integrations frequently, create explicit data exchange protocols, and put failover systems in place in case a third-party system fails.
 
 **Theft and Forgery of Tickets Risk** 
+
 Definition: The possibility that users or outside parties will try to take advantage of the system in order to get tickets illegally or create fake tickets for travel. This could entail creating fake e-tickets or avoiding payment procedures.
 Impact: Reduced income, trouble with the law, more security expenses, and possible delays in train operations.
 Mitigation: Use safe payment methods, improve fraud detection techniques, and put in place reliable ticket validation mechanisms (such as RFID and QR codes).
 
 **Customer Support Overload Risk** 
+
 Risk: The possibility that the customer support staff will be overloaded with questions or complaints, particularly in the event of system outages, ticket cancellations, or scheduling interruptions.
 Impact: Poor customer service, long response times, loss of confidence, and client attrition.
 Reduction of damage: Provide self-service assistance tools, use AI-driven chatbots to handle simple inquiries, and make sure you have enough workers on hand at peak times.
 
-**Risk for Change Management and System Upgrades** 
+**Risk for Change Management and System Upgrades**
+ 
 Definition: The possibility that adding new functionality, updates, or upgrades would cause instability in the system or unanticipated consequences like malfunctions, slowdowns, or outages.
 Impact: Decreased system performance, annoyance from users, and disruption of services.
 Mitigation: Establish rollback procedures in case of unsuccessful deployments, adopt a structured change management strategy, and rigorously test all updates in a staging environment.
 
 **Data Loss or Corruption Risk** 
+
 Definition: The possibility that important data—such as transaction, ticketing, or passenger information—will be lost or corrupted as a result of database problems, system malfunctions, or careless backup management.
 Impact: Possible regulatory infractions, loss of transaction data, complaints from customers, and difficulty processing reimbursements.
 Mitigation: Use dependable database management techniques, establish data recovery procedures, and make sure that routine automated backups are performed.
