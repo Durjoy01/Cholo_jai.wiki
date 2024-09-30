@@ -163,6 +163,7 @@ Technical assumptions:
 
                                                              Requirements
 3.1 **Functional Requirements**:
+
 As a customer named Durjoy, he was planning a train trip by using the train ticket booking website (**CHOL JAI**) to complete his journey. Here's how his experience:
 He opened the website and input his travel details. He selected the departure location Dhaka and the destination Chittagong, and the system showed him the available trains for his chosen route.(**From Where to Where Search function**).
 After searching, he viewed the train schedules. The system provides him with detailed train timings, availability, and types of seats for each train on his selected route. (**Train Schedule/Info function**).
