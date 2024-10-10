@@ -164,17 +164,89 @@ Technical assumptions:
                                                              Requirements
 3.1 **Functional Requirements**:
 
-As a customer named Durjoy, he was planning a train trip by using the train ticket booking website (**CHOL JAI**) to complete his journey. Here's how his experience:
-He opened the website and input his travel details. He selected the departure location Dhaka and the destination Chittagong, and the system showed him the available trains for his chosen route.(**From Where to Where Search function**).
-After searching, he viewed the train schedules. The system provides him with detailed train timings, availability, and types of seats for each train on his selected route. (**Train Schedule/Info function**).
-As a first-time user, he registered his details. He provided my name, contact information, and ID proof, which is securely stored in the system for future reference. (**Register User Info function**).
-After choosing a suitable train and seat, he proceeded to the ticket confirmation page. He double-checked the details and clicked on the ‘Confirm Ticket’ button to finalize his booking. (**Confirm Ticket function**):
-Then he was redirected to the payment gateway where he chose his preferred payment method. After entering the necessary details, the payment is processed, and the ticket was successfully booked. (**Payment Method/Payment Gateway function**)
-Then, he received a ticket confirmation email. The email contains his booking reference number, seat details, and a digital copy of the ticket for printing (**Ticket Confirmation Mail function**)
-While waiting for the journey, he explored the website's Travel Guides and Resources section. He finds helpful travel tips for his destination Chittagong. (**Travel Guides and Resources function**)
-He has a question about bringing extra luggage on the train, so he uses the Customer Support Live Chat. A chatbot assisted him, answering about luggage policies.(**Customer Support Chat function**)
-Later, His plans changed. He needs to cancel his ticket. He visited the cancellation section, input his booking details, and requested a refund. The system confirms that he is eligible for a partial refund, and receives a confirmation email once the cancellation is processed.(**Refund and Cancellation function**)
-In the end, can say Durjoy’s journey through the ticket booking system was smooth. The system provided everything he needed, including travel resources, support, and an easy payment process.
+### 1. *As a user*  
+I want to search from where to where I will travel  
+So that, I can find train options for my desired route.  
+*Confirmation:*  
+- The system will ask for the departure and destination locations.
+- If trains are available, it will show them to the user. If not, it will notify the user of no available trains for that route.
+
+---
+
+### 2. *As a user*  
+I want to view the train schedule or information  
+So that, I can plan my travel based on available trains and their timings.  
+*Confirmation:*  
+- The user will enter the desired train or route.
+- The system will display the schedule, including arrival and departure times, train status (delays, cancellations), and available facilities.
+
+---
+
+### 3. *As a user*  
+I want to confirm my train ticket  
+So that, I can secure my seat and confirm my travel plan.  
+*Confirmation:*  
+- After choosing a train and seat, the user will confirm the booking.
+- The system will display a booking confirmation, and the user’s seat will be reserved.
+
+---
+
+### 4. *As a user*  
+I want to cancel my ticket and request a refund  
+So that, I can manage my booking and get a refund if necessary.  
+*Confirmation:*  
+- The user will select a booked ticket to cancel.
+- The system will process the cancellation, following the refund policy, and notify the user of the refund status.
+
+---
+
+### 5. *As a user*  
+I want to register my personal information  
+So that, I don’t need to re-enter my details every time I make a booking.  
+*Confirmation:*  
+- The user will enter personal details such as name, contact information, and preferences.
+- The system will save the data securely, allowing future logins and faster bookings.
+
+---
+
+### 6. *As a user*  
+I want to choose my preferred payment method  
+So that, I can pay for my train tickets easily and securely.  
+*Confirmation:*  
+- The system will present multiple payment options like credit card, debit card, and e-wallets.
+- Once the payment is made, the user will get a confirmation, and the booking will be completed.
+
+---
+
+### 7. *As a user*  
+I want to receive a confirmation email with my ticket details  
+So that, I have a record of my booking and can access it at any time.  
+*Confirmation:*  
+- The system will send an email with the ticket details, including the booking reference number, train information, and travel date.
+
+---
+
+### 8. *As a user*  
+I want to access travel guides and helpful resources  
+So that, I can plan my trip better with tips on destinations and local transportation options.  
+*Confirmation:*  
+- The system will provide travel guides, tips, and local transportation details based on the destination entered by the user.
+
+---
+
+### 9. *As a user*  
+I want to access customer support via live chat or chatbot  
+So that, I can get help with any questions or issues regarding my booking or travel.  
+*Confirmation:*  
+- The system will offer a live chat or chatbot option, providing real-time assistance for queries about schedules, bookings, cancellations, or general travel inquiries.
+
+---
+
+### 10. *As an admin*  
+I want to check passenger information  
+So that, I can manage bookings, monitor capacity, and handle customer support efficiently.  
+*Confirmation:*  
+- The system will allow the admin to access passenger details through a secure interface, enabling them to manage bookings, handle cancellations, and provide customer support when necessary.
 
 3.2 **Non Functional Requirements** :
 **Performance**:
