@@ -6,6 +6,7 @@ Decision about coding standard.
 Decision about documentation tool. 
 
 
+
 General Items =============
 
 Need a Trello board created for this project and team. Actions and other details will be posted there. Columns used need to be decided. Someone needs to create and invite other team members.
