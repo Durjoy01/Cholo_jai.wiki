@@ -1,0 +1,1 @@
+Airbnb JavaScript Style Guide format for coding will be used as Coding standard for the project. [Find the rules here](https://airbnb.io/javascript/react/)
