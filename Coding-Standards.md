@@ -1,4 +1,4 @@
-#React-coding-standard
+# **React-coding-standard**
 
 Create custom hooks for reusable logic:
 const useFetchData = (url) => {
