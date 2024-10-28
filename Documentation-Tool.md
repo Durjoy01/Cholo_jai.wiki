@@ -12,7 +12,8 @@ Can be installed globally or as dev dependency. Using the command "npm install -
 JSDoc comments stays above the actual code that we want to document, whether functions, classes, or variables. They start with /** and typically include annotations like @param, @returns, and @example.
 For example:
 ![Screenshot 2024-10-28 142631](https://github.com/user-attachments/assets/3b8aaa05-3774-4413-9b5e-ab8941aeec6e)
+
 Here we are documenting a function.
-### Running JSDoc to generate documentation:
+### 3)Running JSDoc to generate documentation:
 Using the command "npx jsdoc yourFile.js -d docs", we will get formatted documentation in a html file. Replacing yourfile.js with our example.js and ruuning the command, we got this:
 ![Screenshot 2024-10-28 143458](https://github.com/user-attachments/assets/c9f6bc48-4894-443c-9fc4-1b1aa4518344)
