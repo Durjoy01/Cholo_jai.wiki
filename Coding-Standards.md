@@ -67,4 +67,233 @@ test('renders the component', () => {
   const element = screen.getByText(/Hello/);
   expect(element).toBeInTheDocument();
 });
+------------------------------------
+------------------------------------
+
+# **Express-coding-standard**
+
+#Let's follow a consistent indentation style (e.g., 2 spaces).
+Use a consistent naming convention:
+1. Variables and functions: camelCase.
+2. Constants: UPPER_CASE.
+3. Class names: PascalCase.
+
+#Code Style:
+1. Use a linter like ESLint to enforce JavaScript style rules.
+2. Follow Prettier for formatting rules (optional but useful).
+3. Use strict mode ('use strict';) at the top of files.
+4. Prefer arrow functions when dealing with callbacks or anonymous functions.
+
+#Error Handling:
+Always use a central error-handling middleware.
+Return meaningful error messages:
+app.use((err, req, res, next) => {
+  res.status(err.status || 500).json({
+    message: err.message || 'Internal Server Error',
+  });
+});
+
+
+#Use try-catch blocks for async operations:
+async function someAsyncFunction(req, res, next) {
+  try {
+    // operation
+  } catch (error) {
+    next(error);
+  }
+}
+
+
+#Middlewares:
+Use middlewares for logging, authentication, validation, etc.
+For example, a logging middleware
+app.use((req, res, next) => {
+  console.log(`${req.method} ${req.url}`);
+  next();
+});
+
+
+#Define routes in separate files and keep them modular:
+const express = require('express');
+const router = express.Router();
+
+router.get('/users', getUsers);
+router.post('/users', createUser);
+
+module.exports = router;
+
+
+#Store sensitive data in environment variables using a .env file:
+PORT=3000
+DB_HOST=localhost
+
+Use dotenv to load them
+require('dotenv').config();
+const port = process.env.PORT;
+
+
+#Use helmet to set HTTP headers for security:
+bash: npm install helmet
+js: const helmet = require('helmet');
+app.use(helmet());
+a) Validate user inputs with libraries like Joi or express-validator.
+b) Avoid using eval() and unsanitized inputs.
+
+#Use async/await over callbacks for asynchronous operations:
+app.get('/users', async (req, res, next) => {
+  try {
+    const users = await User.find();
+    res.json(users);
+  } catch (error) {
+    next(error);
+  }
+});
+
+#Handle promise rejections properly:
+process.on('unhandledRejection', (reason, promise) => {
+  console.error('Unhandled Rejection:', reason);
+});
+
+#Logging:
+bash: npm install morgan
+js: const morgan = require('morgan');
+app.use(morgan('dev'));
+
+# Testing:
+1. Write unit tests for controllers and services using libraries like Mocha, Jest, or Chai.
+2. Perform integration tests for routes
+
+#Comments:
+1. Use meaningful comments to explain complex logic.
+2. Avoid unnecessary or redundant comments
+// This handles user login logic
+
+#Use app.listen() Once:
+Call app.listen() only in one place (e.g., in app.js or server.js).
+Example app.js:
+
+require('dotenv').config();
+const express = require('express');
+const helmet = require('helmet');
+const morgan = require('morgan');
+const userRoutes = require('./routes/users');
+
+const app = express();
+
+// Middleware
+app.use(express.json());
+app.use(helmet());
+app.use(morgan('dev'));
+
+// Routes
+app.use('/api/v1/users', userRoutes);
+
+// Error handling
+app.use((err, req, res, next) => {
+  res.status(err.status || 500).json({
+    message: err.message || 'Internal Server Error',
+  });
+});
+
+// Start the server
+const port = process.env.PORT || 3000;
+app.listen(port, () => {
+  console.log(`Server running on port ${port}`);
+});
+
+
+------------------------------------
+------------------------------------
+
+# **MongoDB-coding-standard**
+
+1. Schema Design Standards
+1.1 Use Appropriate Data Types
+Always use the correct data type for fields. For example, use Number for numeric data, Boolean for true/false values, and Date for date fields.
+1.2 Limit Document Size
+Ensure that documents remain within an optimal size (ideally less than 1MB) to maintain performance, though MongoDB supports documents up to 16MB.
+1.3 Design for Access Patterns
+Structure documents based on how data is accessed:
+Embed data in the same document when related data is always accessed together.
+Use references for one-to-many or many-to-many relationships to avoid excessive duplication.
+1.4 Normalize When Necessary
+Avoid data duplication in cases where updates to multiple documents would be costly or inconsistent. Use normalization with references instead of embedding.
+1.5 Versioning
+Use a versioning scheme for your schema if breaking changes are anticipated. This could involve adding a schemaVersion field to documents.
+
+2. Naming Conventions
+2.1 Collection Names
+Use plural nouns for collections (e.g., users, orders).
+Use lowercase letters and separate words with underscores (snake_case), or camelCase if preferred.
+2.2 Field Names
+Use camelCase for field names (e.g., firstName, orderDate).
+Be descriptive with field names and avoid abbreviations (firstName instead of fName).
+2.3 Index Naming
+Name your indexes logically based on the fields they index. For example, use idx_users_email for an index on the email field in the users collection.
+2.4 Avoid Reserved Words
+Avoid using MongoDB reserved words (like db, collection, or $ prefixed fields) as field names to prevent conflicts.
+
+3. Query and Update Standards
+3.1 Query Efficiency
+Always query on indexed fields to improve performance.
+Use projections to return only the fields needed by your application (e.g., { firstName: 1, lastName: 1 }).
+3.2 Avoid Full Collection Scans
+Ensure that all queries can leverage indexes. Use explain() to check the query execution plan and avoid queries that result in full collection scans.
+3.3 Bulk Operations
+Use bulk operations (e.g., bulkWrite) when performing multiple updates, inserts, or deletes to optimize performance and reduce network overhead.
+3.4 Use Atomic Operations
+Prefer atomic update operators (e.g., $set, $inc, $push, $pull) rather than overwriting documents to avoid concurrency issues.
+3.5 Pagination
+Use efficient pagination techniques, avoiding large skip values in queries. Prefer range-based pagination using indexed fields.
+
+
+4. Indexing Standards
+4.1 Create Indexes for Query Performance
+Ensure indexes are created for fields that are frequently queried. Use compound indexes for queries that involve multiple fields.
+4.2 TTL Indexes
+Use TTL indexes (Time-To-Live) for documents that expire after a certain period (e.g., sessions, logs).
+4.3 Unique Indexes
+Enforce unique indexes where necessary, for example on fields like email in a users collection.
+
+5. Security Standards
+5.1 Authentication
+Always use authentication with usernames and passwords. Use role-based access control (RBAC) to restrict access to certain collections or operations.
+5.2 Input Validation
+Sanitize user inputs to prevent NoSQL injection attacks. Never directly pass user inputs into queries without validation or sanitization.
+5.3 Use SSL/TLS
+Enable SSL/TLS to encrypt data in transit between the application and MongoDB server.
+5.4 Field-Level Encryption
+For sensitive data, use field-level encryption to ensure that only authorized applications can decrypt sensitive fields like passwords or financial information.
+5.5 Limit Database Permissions
+Follow the principle of least privilege. Only grant users the minimum permissions needed to perform their job.
+
+
+6. Performance Best Practices
+6.1 Minimize Round-Trips
+Combine multiple operations into one request whenever possible, such as using bulkWrite() for multiple inserts, updates, or deletes.
+6.2 Sharding
+For large datasets, implement sharding to distribute data across multiple servers. Choose a shard key wisely, one that evenly distributes data and balances the query load.
+6.3 Use Connection Pooling
+Use a connection pool to reuse MongoDB connections rather than creating and destroying connections with every request. Ensure optimal connection pool sizes based on traffic.
+
+7. Error Handling and Logging
+7.1 Error Handling
+Always handle database connection errors, query errors, and timeouts with proper try/catch blocks or error-handling mechanisms in the language of choice.
+7.2 Graceful Failures
+Ensure that your application handles MongoDB failures (e.g., server unavailability, connection time-outs) gracefully by implementing retries or fallbacks.
+7.3 Logging
+Log important database interactions and errors but avoid logging sensitive information like passwords or personal data.
+
+8. Testing and Debugging
+8.1 Unit Testing
+Write unit tests for MongoDB interactions, using mock databases or in-memory databases (such as MongoMemoryServer in Node.js) for faster test execution.
+8.2 Query Explain
+Use explain() to analyze query execution plans and identify inefficient queries that can lead to performance bottlenecks.
+
+9. Version Control and Migrations
+9.1 Schema Versioning
+Track schema changes by including a schemaVersion field or using a dedicated migration service.
+9.2 Database Migrations
+Use a structured migration process (with tools like Migrate-mongo or MongoBee) to handle changes to the schema between different versions of your application.
+
 
