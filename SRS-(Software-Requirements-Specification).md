@@ -170,6 +170,10 @@ So that, I can find train options for my desired route.
 *Confirmation:*  
 - The system will ask for the departure and destination locations.
 - If trains are available, it will show them to the user. If not, it will notify the user of no available trains for that route.
+- The system will ask for the desired date and time they want to travel
+- If trains are available for that particular date then it will show to the user. If not then it will notify the user of no available trains.
+- Users can select their desired boggy based on their preferred price.
+- If seats for that particular boggy are available then tickets can be confirmed, if not then it will notify users that no seats are availble
 
 ---
 
@@ -179,7 +183,7 @@ So that, I can plan my travel based on available trains and their timings.
 *Confirmation:*  
 - The user will enter the desired train or route.
 - The system will display the schedule, including arrival and departure times, train status (delays, cancellations), and available facilities.
-
+- 
 ---
 
 ### 3. *As a user*  
