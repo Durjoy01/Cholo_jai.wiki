@@ -183,7 +183,14 @@ So that, I can plan my travel based on available trains and their timings.
 *Confirmation:*  
 - The user will enter the desired train or route.
 - The system will display the schedule, including arrival and departure times, train status (delays, cancellations), and available facilities.
-- 
+- The user will enter their desired date and times with desired route.
+- The system will display the train and boggy available for that particular date and time based on the route
+- The user applies a filter to view only trains that depart after a specific time (e.g., "after 6 PM").
+- The system displays trains that match the criteria, showing the departure times, train types, and estimated arrival times.
+- The user clicks "View Schedule" and selects "Seat Availability".
+- The system displays available trains for the route along with seat availability for different classes. 
+- The user enters the "From" and "To" stations then the user clicks "View Schedule".
+- The system displays available train schedules along with the total journey duration for each train.
 ---
 
 ### 3. *As a user*  
@@ -192,65 +199,77 @@ So that, I can secure my seat and confirm my travel plan.
 *Confirmation:*  
 - After choosing a train and seat, the user will confirm the booking.
 - The system will display a booking confirmation, and the user’s seat will be reserved.
-
+- The user has selected a train, class, and seat (e.g., Sleeper, AC, Executive).
+- The user clicks on the "Confirm" button to proceed.
+- The system verifies seat availability and prompts the user to confirm their selection and payment method.
+- The user has selected a train, class, and seat, and they have a special offer (e.g., promotional discount, membership discount).
+- The user applies the discount code or offer during the ticket confirmation step.
+- The system applies the discount and shows the revised ticket price. The user can then confirm the ticket purchase.
+- The user wants to book tickets for multiple passengers (group booking).
+- The user selects the number of passengers and enters details for each person (names, ages, seat preferences).
+- The system confirms the availability of enough seats and presents the group booking total. The user confirms the booking and proceeds with payment.
+- The user has selected a seat but wants to upgrade to a higher class (e.g., from Sleeper to AC).
+- The user selects the upgrade option and proceeds to confirm the booking.
+- The system processes the upgrade, shows the updated price, and asks the user to confirm the ticket with the new class and price.
+- The user proceeds to payment and selects the preferred method (e.g., credit/debit card, mobile wallet, UPI, net banking).
+- The system processes the payment through the selected method and confirms the ticket.
 ---
 
 ### 4. *As a user*  
-I want to cancel my ticket and request a refund  
-So that, I can manage my booking and get a refund if necessary.  
-*Confirmation:*  
-- The user will select a booked ticket to cancel.
-- The system will process the cancellation, following the refund policy, and notify the user of the refund status.
-
----
-
-### 5. *As a user*  
 I want to register my personal information  
 So that, I don’t need to re-enter my details every time I make a booking.  
 *Confirmation:*  
 - The user will enter personal details such as name, contact information, and preferences.
 - The system will save the data securely, allowing future logins and faster bookings.
-
+- The user is visiting the train ticket booking website or app for the first time. The user selects "Sign Up" or "Register" to create a new account.
+- The system prompts the user to enter their personal information (name, email, phone number, address, etc.), and the user submits the details to create an account.
+- The user wants to register quickly without manually entering details. The user selects the option to "Sign in with Google".
+- The system retrieves the user’s basic information (e.g., name, email) from their linked social media or third-party account and creates an account in the booking system.
+- The user has successfully entered their personal information. The user is prompted to create a username and password to complete the registration process.
+- The system stores the user’s credentials securely, allowing them to log in for future bookings without re-entering personal information.
+- The user has already registered their personal details in the system. The user wants to update their information (e.g., change phone number, address, or preferences).
+- The system allows the user to update the stored personal details and saves the updated information for future bookings.
+- The user has entered their personal information during registration. The system sends a verification email/SMS to ensure the validity of the contact details.
+- The user clicks on the verification link or enters the code sent to their phone to complete the registration process.
+- The user has entered their personal information and wants to save payment details. The user opts to save their payment method (credit card, debit card, UPI, etc.) for future bookings.
+- The system securely stores the payment information, allowing the user to quickly complete future bookings without re-entering their payment details.
 ---
 
-### 6. *As a user*  
+### 5. *As a user*  
 I want to choose my preferred payment method  
 So that, I can pay for my train tickets easily and securely.  
 *Confirmation:*  
 - The system will present multiple payment options like credit card, debit card, and e-wallets.
 - Once the payment is made, the user will get a confirmation, and the booking will be completed.
-
+- The user selects the "Credit/Debit Card" payment option.
+- The system prompts the user to enter their card details (card number, expiry date, CVV) and processes the payment securely.
+- The user selects the mobile wallet option (e.g., Bkash, Nagad, UPay, Google Pay, Apple Pay).
+- The system redirects the user to their wallet app or prompts them to complete the payment using their preferred wallet method.
+- The user selects the "Net Banking" payment option.
+- The system displays a list of supported banks, and the user selects their bank. The system then redirects the user to the bank’s secure login page to authorize the payment.
+- Users can apply special discount coupons and codes and get discount while paying. 
 ---
 
-### 7. *As a user*  
-I want to receive a confirmation email with my ticket details  
+### 6. *As a user*  
+I want to download a confirmation pdf file with my ticket details  
 So that, I have a record of my booking and can access it at any time.  
 *Confirmation:*  
-- The system will send an email with the ticket details, including the booking reference number, train information, and travel date.
-
+- The user completes a booking successfully and clicks on the "Download PDF" button. The PDF containing the ticket details is generated and downloaded without any issues.
+- The user receives a confirmation PDF with all the necessary details, such as train number, passenger information, journey date, and ticket ID.
+- "Download PDF," but the system fails to generate the file due to a server error or missing data.
+- The system displays an error message, e.g., "Unable to generate the PDF at the moment. Please try again later."
+- The user clicks "Download PDF," but the system fails to generate the file due to a server error or missing data.
+- The system displays an error message, e.g., "Unable to generate the PDF at the moment. Please try again later."
+- The user downloads the PDF successfully but wants to download it again (e.g., for backup).
+- The system allows unlimited or limited downloads based on its policy.
+- The user logs out or the session expires but later wants to download the PDF.
+- The user must log in again to access the booking history and download the PDF.
+- The user tries to download the PDF on a mobile device using an app or browser.
+- The system ensures mobile compatibility and provides a smooth download experience.
+- The user downloads the file, but the PDF cannot be opened due to format issues or file corruption.
+- The user receives a prompt to redownload the file or contact support.
 ---
 
-### 8. *As a user*  
-I want to access travel guides and helpful resources  
-So that, I can plan my trip better with tips on destinations and local transportation options.  
-*Confirmation:*  
-- The system will provide travel guides, tips, and local transportation details based on the destination entered by the user.
-
----
-
-### 9. *As a user*  
-I want to access customer support via live chat or chatbot  
-So that, I can get help with any questions or issues regarding my booking or travel.  
-*Confirmation:*  
-- The system will offer a live chat or chatbot option, providing real-time assistance for queries about schedules, bookings, cancellations, or general travel inquiries.
-
----
-
-### 10. *As an admin*  
-I want to check passenger information  
-So that, I can manage bookings, monitor capacity, and handle customer support efficiently.  
-*Confirmation:*  
-- The system will allow the admin to access passenger details through a secure interface, enabling them to manage bookings, handle cancellations, and provide customer support when necessary.
 
 3.2 **Non Functional Requirements** :
 **Performance**:
