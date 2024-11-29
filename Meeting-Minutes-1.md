@@ -730,7 +730,7 @@ style='font-size:12.0pt;mso-bidi-font-size:10.0pt;line-height:150%;font-family:
 "Courier New";mso-fareast-font-family:"Times New Roman"'>Attendees: [Tasnim Fardaus(TF),Durjoy
 Barua(DB),</span> <span style='font-size:12.0pt;mso-bidi-font-size:10.0pt;
 line-height:150%;font-family:"Courier New";mso-fareast-font-family:"Times New Roman"'>Fiad
-Sarowar(FS), Rahma Khan Isha(RK), Rafid Hasan(RH)<o:p></o:p></span></p>
+Sarowar(FS) <o:p></o:p></span></p>
 
 <p class=MsoNormal style='text-align:justify;text-justify:inter-ideograph;
 tab-stops:45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt 595.4pt 641.2pt 687.0pt 732.8pt'><span
