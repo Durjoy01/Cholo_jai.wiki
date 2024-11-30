@@ -1,5 +1,7 @@
 Understanding the MVC Design Pattern and Its Application in Our Project
+
 What is MVC?
+
 MVC (Model-View-Controller) is a design pattern commonly used for developing software applications. It separates an application into three interconnected components:
 1.	Model: Represents the data and the business logic of the application. It is responsible for:
 o	Managing and retrieving data from databases.
