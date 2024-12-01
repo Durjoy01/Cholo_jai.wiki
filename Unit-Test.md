@@ -3,19 +3,32 @@
 
 ## Features of Jest:
 
-### Key Features: Ease of Use: Works out of the box with minimal configuration.
-### Fast Performance: Executes tests in parallel to improve speed.
-### Built-in Mocking: Includes tools to mock functions, modules, and timers.
-### Snapshots: Captures and compares snapshots of UI or data structures to test for unexpected changes.
-### Code Coverage: Tracks how much of your code is exercised during tests.
-### Watch Mode: Automatically reruns tests when code changes are detected.
-### Wide Ecosystem Support: Works seamlessly with React, Angular, Node.js, and more.
+### Key Features: 
+Ease of Use: Works out of the box with minimal configuration.
+### Fast Performance: 
+Executes tests in parallel to improve speed.
+### Built-in Mocking: 
+Includes tools to mock functions, modules, and timers.
+### Snapshots: 
+Captures and compares snapshots of UI or data structures to test for unexpected changes.
+### Code Coverage: 
+Tracks how much of your code is exercised during tests.
+### Watch Mode: 
+Automatically reruns tests when code changes are detected.
+### Wide Ecosystem Support: 
+Works seamlessly with React, Angular, Node.js, and more.
 
-# Benefits of Jest: 
-No Extra Tools Required: Contains mocking tools, assertion libraries, and test runners all in one package.
-Community and Support: Supported by a sizable developer community and Facebook.
-Combining with CI/CD: interacts with well-known continuous integration platforms like Travis CI, Jenkins, and GitHub Actions with ease.
-Basic example of Jest:
+## Benefits of Jest: 
+
+### No Extra Tools Required: 
+Contains mocking tools, assertion libraries, and test runners all in one package.
+### Community and Support: 
+Supported by a sizable developer community and Facebook.
+### Combining with CI/CD: 
+interacts with well-known continuous integration platforms like Travis CI, Jenkins, and GitHub Actions with ease.
+
+
+## Basic example of Jest:
 
 UserService module with a function to calculate a user’s age based on their date of birth.
 // userService.js
@@ -65,9 +78,11 @@ describe('calculateAge', () => {
 
 ### Running the test with Jest: 
 
-Installation method: npm install --save-dev jest
-Run the test: npx jest
-Output: 
+### Installation method: 
+npm install --save-dev jest
+### Run the test: 
+npx jest
+### Output: 
 PASS  ./userService.test.js
   calculateAge
     ✓ calculates age correctly for a past date (2 ms)
