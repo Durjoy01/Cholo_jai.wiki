@@ -23,10 +23,7 @@ const useFetchData = (url) => {
       } finally {
         setLoading(false);
       }
-    };
-
-    fetchData();
-  }, [url]);
+    };fetchData();},[url]);
 
   return { data, loading, error };
 };
