@@ -1,3 +1,5 @@
+Jset framewrok: https://jestjs.io/docs/testing-frameworks
+
 # Overview: 
 **Jest** is a powerful and flexible JavaScript testing framework developed by Facebook. It is widely used in modern web development for testing JavaScript and TypeScript applications, especially those built with React. Jest simplifies the testing process by providing an all-in-one solution for running tests, mocking dependencies, and generating reports.
 
