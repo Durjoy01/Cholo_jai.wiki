@@ -15,9 +15,9 @@ North South University
 Software Engineering (CSE - 327)
 
 
-                                                    #  SRS
 
-                                                 ##  Introduction
+
+                                                   **Introduction**
 
 1.1 **Purpose**:  Purchasing train tickets accomplishes a number of vital tasks that make traveling by train easy. The first benefit of buying rail tickets is that they enable people to reserve a spot on a particular train for a specified day and time. Passengers' travel is made more comfortable and crowding is prevented with the help of this reservation system. Passenger flow is also managed with the use of this reservation system. There are further financial benefits to purchasing rail tickets in advance. A cost-effective option for travel is offered by the several train companies that offer discounts and special pricing for early ticket bookings. Travelers can benefit from these affordable offers and reduce their trip expenses by making earlier plans and buying their tickets.
 Purchasing train tickets also saves travelers time and the boarding procedure. Travelers can board the train quickly and easily if they have a pre-purchased ticket, as it removes the need to wait in large lines at the station. Particularly for major routes where there is a large demand for tickets, this convenience is especially helpful during peak travel seasons. It has also become even more accessible and convenient to purchase rail tickets online or through mobile apps. Travelers now have flexibility and ease in arranging their trips with the ability to purchase tickets from the comfort of their homes or while on the go. Additionally, seat selection tools, rapid booking confirmations and a range of payment choices are provided by online ticketing systems, which improves passengers' overall travel experience.
@@ -124,7 +124,7 @@ Impact: Possible regulatory infractions, loss of transaction data, complaints fr
 Mitigation: Use dependable database management techniques, establish data recovery procedures, and make sure that routine automated backups are performed.
 
 
-                                                ## Overall Description
+                                                **Overall Description**
 
 2.1 **User classes and characteristics**:
 Users of online rail ticket system can be categorized into 2 groups:
@@ -178,7 +178,7 @@ Technical assumptions:
 
 
 
-                                           # Requirements
+                                           **Requirements**
 3.1 **Functional Requirements**:
 
 ### 1. *As a user*  
