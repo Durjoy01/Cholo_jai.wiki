@@ -5,9 +5,9 @@
 
 ## Decisions
 - **Unit Testing Requirement:** All modules must include unit tests before final submission.  
-- **Testing Tools:**  
-  - **Frontend:** Jest and React Testing Library.  
-  - **Backend:** Supertest for API testing.  
+- **Testing Tools:**
+ Jest and React Testing Library.  
+
 
 ---
 
