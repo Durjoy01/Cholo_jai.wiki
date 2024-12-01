@@ -17,7 +17,6 @@
 |-----------------------------------|-----------------------------|-----------------------|
 | Implement Unit Tests (Frontend)    | All                        | 01/12/2024           |
 | Implement Unit Tests (Backend)     | All                        | 01/12/2024           |
-| Review and Merge Test Code to Main | All                        | 01/12/2024           |
 
 
 ---
