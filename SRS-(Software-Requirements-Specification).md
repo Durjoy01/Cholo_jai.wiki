@@ -1,6 +1,6 @@
-                                                             SRS
+                                                     # SRS
 
-                                                         Introduction
+                                                 ## Introduction
 
 1.1 **Purpose**:  Purchasing train tickets accomplishes a number of vital tasks that make traveling by train easy. The first benefit of buying rail tickets is that they enable people to reserve a spot on a particular train for a specified day and time. Passengers' travel is made more comfortable and crowding is prevented with the help of this reservation system. Passenger flow is also managed with the use of this reservation system. There are further financial benefits to purchasing rail tickets in advance. A cost-effective option for travel is offered by the several train companies that offer discounts and special pricing for early ticket bookings. Travelers can benefit from these affordable offers and reduce their trip expenses by making earlier plans and buying their tickets.
 Purchasing train tickets also saves travelers time and the boarding procedure. Travelers can board the train quickly and easily if they have a pre-purchased ticket, as it removes the need to wait in large lines at the station. Particularly for major routes where there is a large demand for tickets, this convenience is especially helpful during peak travel seasons. It has also become even more accessible and convenient to purchase rail tickets online or through mobile apps. Travelers now have flexibility and ease in arranging their trips with the ability to purchase tickets from the comfort of their homes or while on the go. Additionally, seat selection tools, rapid booking confirmations and a range of payment choices are provided by online ticketing systems, which improves passengers' overall travel experience.
@@ -107,7 +107,7 @@ Impact: Possible regulatory infractions, loss of transaction data, complaints fr
 Mitigation: Use dependable database management techniques, establish data recovery procedures, and make sure that routine automated backups are performed.
 
 
-                                                       Overall Description
+                                                ## Overall Description
 
 2.1 **User classes and characteristics**:
 Users of online rail ticket system can be categorized into 2 groups:
@@ -161,42 +161,123 @@ Technical assumptions:
 
 
 
-                                                             Requirements
+                                           # Requirements
 3.1 **Functional Requirements**:
 
 ### 1. *As a user*  
-I want to search from where to where I will travel  
-So that, I can find train options for my desired route.  
-*Confirmation:*  
-- The system will ask for the departure and destination locations.
-- If trains are available, it will show them to the user. If not, it will notify the user of no available trains for that route.
-- The system will ask for the desired date and time they want to travel
-- If trains are available for that particular date then it will show to the user. If not then it will notify the user of no available trains.
-- Users can select their desired boggy based on their preferred price.
-- If seats for that particular boggy are available then tickets can be confirmed, if not then it will notify users that no seats are availble
+I want to search for available train options
+So that, I can find a suitable train for my travel based on my preferences.
+
+**Confirmation:**
+
+**From and To Location:**
+
+The user wants to search for trains based on their departure and destination stations.
+The user selects or enters the "From" and "To" locations (e.g., "Delhi" to "Mumbai").
+The system validates the entered locations (ensuring they are valid station names or codes) and presents the available train options for that route.
+
+**Travel Date:**
+
+-The user selects or enters the date of travel.
+-The system validates the date format and checks for availability of trains on the selected date.
+-The user can also select a specific time of day (e.g., morning, afternoon, or evening) if the system offers that option.
+-The system shows the available trains for the selected date, displaying departure times and other relevant information.
+
+**Boggy Type (Class or Train Type):**
+
+-The user wants to specify the type of train or class they prefer (e.g., Sleeper, AC, Executive).
+-The user selects the "Boggy Type" or "Train Class" from available options (e.g., Sleeper, AC 3-tier, AC 2-tier, Executive).
+-The system filters the train options based on the selected class and displays only those that match the user’s preference.
+
+**Additional Preferences (Optional):**
+
+-The user can apply other filters, such as train type (e.g., express, superfast, or local), seat availability (e.g., window seat, aisle seat), or special services (e.g., meal options).
+-The system shows relevant train options based on these additional preferences, allowing the user to narrow down their search further.
+
+**Search Results:**
+
+-After entering the required details (From, To, Date, and Boggy Type), the user clicks the "Search" button.
+-The system processes the search and displays a list of available trains based on the selected criteria.
+-Each train option shows essential details such as train number, train name, departure and arrival times, available classes, and seat availability.
+-The user can sort the results by time, price, or class to find the most suitable option.
+
+**Invalid Search Inputs:**
+
+-If the user enters an invalid location (e.g., a misspelled station name or a station that does not exist), the system prompts the user to correct the error and re-enter the valid location.
+-If no trains are available for the selected route and date, the system notifies the user and suggests alternative dates, routes, or classes.
+
+**Clear Search:**
+
+-If the user wants to start a new search or reset the current search criteria, they can click on the "Clear Search" button.
+The system resets all fields (From, To, Date, Boggy Type) to their default state, allowing the user to begin a new search with fresh inputs.
+
+**Final Confirmation:**
+
+-Once the user selects a train option from the search results, they can proceed to view seat availability or move forward with the booking process.
+-The system confirms that the user has selected the desired train and directs them to the next steps in the booking process (seat selection, payment, etc.).
 
 ---
 
 ### 2. *As a user*  
-I want to view the train schedule or information  
-So that, I can plan my travel based on available trains and their timings.  
-*Confirmation:*  
-- The user will enter the desired train or route.
-- The system will display the schedule, including arrival and departure times, train status (delays, cancellations), and available facilities.
-- The user will enter their desired date and times with desired route.
-- The system will display the train and boggy available for that particular date and time based on the route
-- The user applies a filter to view only trains that depart after a specific time (e.g., "after 6 PM").
-- The system displays trains that match the criteria, showing the departure times, train types, and estimated arrival times.
-- The user clicks "View Schedule" and selects "Seat Availability".
-- The system displays available trains for the route along with seat availability for different classes. 
-- The user enters the "From" and "To" stations then the user clicks "View Schedule".
-- The system displays available train schedules along with the total journey duration for each train.
+
+I want to search for train information by train name  
+So that, I can view specific details about a particular train.
+
+**Confirmation:**
+
+- **Train Name Search:**
+  - The user wants to find specific information about a train by entering the name or number of the train (e.g., "Rajdhani Express" or "12345").
+  - The user enters the correct train name or number in the search field and clicks "Search."
+  - The system validates the train name or number to ensure it matches an existing train in the database.
+  
+- **Train Information Display:**
+  - Once the user enters a valid train name or number, the system retrieves and displays detailed information about the train.
+  - The displayed information includes:
+    - **Train Name and Number:** The official name and unique number of the train.
+    - **Route Details:** Departure and arrival stations, including intermediate stations along the route.
+    - **Train Schedule:** Departure and arrival times for each station on the route.
+    - **Train Type:** Whether the train is an express, superfast, or passenger train.
+    - **Classes Available:** The different classes available on the train (e.g., Sleeper, AC, Executive).
+    - **Seat Availability:** The real-time seat availability in various classes (if applicable).
+    - **Other Services:** Special amenities or services available on the train (e.g., catering, Wi-Fi, power outlets).
+
+- **Invalid Train Name or Number:**
+  - If the user enters an incorrect or non-existent train name or number, the system notifies the user that the train could not be found.
+  - The user is prompted to recheck the spelling or enter a different valid train name/number.
+  - The system may offer suggestions for popular trains or auto-correct common errors.
+
+- **Train Route and Schedule Details:**
+  - The user wants to view detailed route information for the selected train.
+  - The system displays the full route map with a list of stations the train passes through, showing scheduled departure and arrival times.
+  - If there are delays or updated schedules, the system may show real-time updates (e.g., delayed arrival time or modified route).
+
+- **Train Facilities:**
+  - The user wants to know more about the facilities provided on the train.
+  - The system provides information on amenities such as food services, cleanliness, onboard entertainment, and Wi-Fi availability (if applicable).
+  - It also shows whether the train has sleeper berths, AC coaches, and other specific services available.
+
+- **Search Result Filters:**
+  - The user can filter or sort the search results based on criteria like train type, schedule, or seat availability.
+  - For example, the user may filter the train by class (e.g., "Only AC Trains") or check if seats are available in a specific class (e.g., "Sleeper" or "AC 3-tier").
+  
+- **Alternative Train Suggestions:**
+  - If the searched train is unavailable or there are no results, the system suggests alternative trains running on the same route or between similar stations.
+  - These alternatives could be trains that are available at nearby times or offer similar services.
+
+- **Clear Search:**
+  - If the user wishes to search for another train, they can click on the "Clear Search" button.
+  - The system resets the train name field, allowing the user to enter a new train name or number to search for different train information.
+
+- **Final Confirmation:**
+  - Once the user selects a train from the search results, the system confirms the selected train's details and allows the user to proceed with further actions, such as checking seat availability or making a reservation.
+  - The system displays a summary of the selected train information and may direct the user to booking options or further train-related services.
 ---
+
 
 ### 3. *As a user*  
 I want to confirm my train ticket  
 So that, I can secure my seat and confirm my travel plan.  
-*Confirmation:*  
+**Confirmation:**
 - After choosing a train and seat, the user will confirm the booking.
 - The system will display a booking confirmation, and the user’s seat will be reserved.
 - The user has selected a train, class, and seat (e.g., Sleeper, AC, Executive).
@@ -269,6 +350,112 @@ So that, I have a record of my booking and can access it at any time.
 - The user downloads the file, but the PDF cannot be opened due to format issues or file corruption.
 - The user receives a prompt to redownload the file or contact support.
 ---
+
+
+### 7. *As a user*
+  
+I want to edit my personal information in my booking  
+So that, I can update my details before finalizing the ticket.
+
+**Confirmation:**
+
+- **Personal Details Edit:**
+  - The user has already made a booking but needs to edit personal information such as name, age, gender, or contact details.
+  - The user clicks on the "Edit Info" button next to their booking and modifies the relevant fields (e.g., updating the contact number or correcting the name).
+  - The system validates the entered information (e.g., ensuring the name matches the ID format or checking if the contact number is valid).
+  - The system confirms the successful update of the personal information and reflects the changes in the user profile.
+
+- **Email or Contact Number Change:**
+  - The user wants to update their email or phone number for booking-related notifications.
+  - The user selects the "Edit Contact Info" option, enters the new email or phone number, and confirms the change.
+  - The system verifies the new contact details (e.g., sending a verification code to the new phone number or email).
+  - The system confirms that the contact details have been successfully updated and reflects the new contact information.
+
+- **Gender or Age Change:**
+  - The user needs to update their gender or age information for a specific reason (e.g., correcting age for a discount or ensuring proper classification).
+  - The user selects "Edit Personal Info," changes the gender or age, and submits the updated details.
+  - The system validates the age format and confirms the change, updating the booking with the revised personal information.
+
+- **Emergency Contact Update:**
+  - The user wants to add or update an emergency contact person’s details.
+  - The user selects the "Edit Emergency Contact" option, enters the contact's name, relationship, and phone number.
+  - The system validates the new contact details and confirms the update of the emergency contact information.
+
+- **Document or ID Update:**
+  - The user needs to update the document or ID information (e.g., passport number, government ID).
+  - The user selects the "Edit Document Info" button, enters the new document details (e.g., passport number), and uploads a scanned copy (if required).
+  - The system validates the document format (if applicable) and confirms the updated document or ID information.
+
+- **Multiple Passengers Information Edit (Group Booking):**
+  - The user has made a group booking but needs to edit the information for individual passengers, such as names, ages, or contact details.
+  - The user selects "Edit Group Info," updates the details for one or more passengers, and confirms the changes.
+  - The system validates the changes and ensures all passengers’ information is updated successfully. If there is a seat preference or a need to reassign seats, the system may prompt the user to reselect seating.
+  - The system confirms that the changes have been applied to the entire group and updates the booking accordingly.
+
+- **System Notification of Successful Update:**
+  - After editing the information, the user clicks on "Confirm Changes" to save the updates.
+  - The system displays a confirmation message that the user’s personal details have been successfully updated.
+  - The updated details are reflected in the user’s booking and profile.
+
+- **Final Review and Confirmation:**
+  - The user is shown a summary of the edited details (e.g., name, age, email, emergency contact) and prompted to review them.
+  - The user clicks "Confirm" to finalize the changes, and the system processes the update.
+  - The user receives a confirmation message or email with the updated booking details and information.
+---
+
+### 8. *As a user*  
+I want to log in to my account  
+So that, I can access my bookings, manage my profile, and proceed with the ticket purchase.
+
+**Login Process:**
+
+- **Traditional Login (Email and Password):**
+  - The user enters their registered email address and password in the login fields.
+  - The system verifies the email and password combination.
+  - If the credentials are correct, the user is logged in and redirected to their account dashboard, where they can view bookings, manage their profile, and access other features.
+  - If the credentials are incorrect, the system displays an error message and prompts the user to retry.
+
+- **Forgot Password:**
+  - If the user cannot remember their password, they can click on the "Forgot Password?" link.
+  - The system prompts the user to enter their registered email address.
+  - The system sends a password reset link to the user's email address, allowing them to set a new password.
+  - Once the user resets the password, they can log in with the new password.
+
+- **Google Login (Single Sign-On):**
+  - The user opts to log in using their Google account by clicking on the "Login with Google" button.
+  - The system redirects the user to the Google authentication page.
+  - The user selects their Google account (or enters login credentials if not already logged in).
+  - Google prompts the user to grant permission to the system to access their basic profile information (name, email, etc.).
+  - Once the user grants permission, the system uses the Google credentials to log the user in automatically.
+  - The user is redirected to their account dashboard, where they can manage bookings and profile details.
+  - If the user is not registered with the system, the system will prompt them to sign up with their Google account details.
+
+- **New User (Sign Up via Google):**
+  - If the user logs in using Google but doesn’t have an existing account with the system, the system offers an option to sign up using their Google account.
+  - The user is asked to confirm their details (e.g., email, name) and proceed with registration.
+  - The system creates an account using the information provided by Google and logs the user in.
+
+- **Social Media or Other Third-Party Login Options (Optional):**
+  - If the system offers other login options (e.g., Facebook, Apple ID, or other social platforms), the user can select their preferred option for one-click login.
+  - The system redirects to the selected platform’s authentication page, and after successful login, the user is automatically logged in.
+
+- **Session Expiry or Logout:**
+  - If the user is inactive for a certain period, the session may expire, and the system prompts the user to log in again.
+  - If the user wishes to log out, they can click on the "Logout" button from their account dashboard or menu, and the system will log them out and redirect them to the login page.
+
+- **Error Handling:**
+  - If there is an issue during login (e.g., connectivity problem or server error), the system displays a clear error message (e.g., "Unable to log in at this time. Please try again later").
+  - The user is prompted to try again after resolving the issue or retrying the login process.
+
+- **Security Features:**
+  - The system may offer two-factor authentication (2FA) for added security. If enabled, after entering their password, the user will be prompted to enter a one-time passcode sent to their registered email or phone number.
+  - The system supports secure encryption of user credentials to protect sensitive data.
+
+- **Final Login Confirmation:**
+  - Once the user logs in successfully, they are shown a confirmation message (e.g., "Welcome back, [Name]!").
+  - The user can access their personal account dashboard, view previous bookings, or proceed with booking new tickets.
+---
+
 
 
 3.2 **Non Functional Requirements** :
