@@ -246,17 +246,19 @@ app.use(morgan('dev'));
 2. Avoid unnecessary or redundant comments
 // This handles user login logic
 
-#Use app.listen() Once:
+
+### Use app.listen() Once:
+
 Call app.listen() only in one place (e.g., in app.js or server.js).
 
-Example app.js:
+
+**Example app.js:**
 
 require('dotenv').config();
 const express = require('express');
 const helmet = require('helmet');
 const morgan = require('morgan');
 const userRoutes = require('./routes/users');
-
 const app = express();
 
 // Middleware
