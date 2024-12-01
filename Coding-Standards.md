@@ -114,7 +114,7 @@ Use a consistent naming convention:
 -Use a consistent indentation style (2 spaces).
 -Use a linter like ESLint to enforce JavaScript style rules and Prettier for automatic formatting.
 
-# .eslintrc.json
+.eslintrc.json
 {
   "rules": {
     "indent": ["error", 2]
