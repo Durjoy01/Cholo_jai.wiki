@@ -3,7 +3,7 @@
 ### 1. **Custom Hooks for Reusable Logic**
 - Always use custom hooks for reusable logic to promote modularity.
 
-```javascript
+**code**
 import { useState, useEffect } from 'react';
 
 const useFetchData = (url) => {
